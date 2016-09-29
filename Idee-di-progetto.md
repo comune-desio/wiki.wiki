@@ -1,1 +1,1 @@
-1. mappatura dei locali vuoti
+1. [Mappatura locali vuoti](https://github.com/comune-desio/PROGETTO-ECDM/wiki/Progetto:-Marketing-digitale-e-del-territorio)
