@@ -1,1 +1,3 @@
 1. [Mappatura locali vuoti](https://github.com/comune-desio/PROGETTO-ECDM/wiki/Progetto:-Marketing-digitale-e-del-territorio)
+2. [Mappatura immobili comunali inutilizzati](https://www.rockit.it/news/stato-edifici-abbandonati-bandi-pubblici-utilizzo)
+3. [Band musicale](https://www.facebook.com/cristina.redi.1/posts/1762868830629871?comment_id=1762926503957437&reply_comment_id=1762933740623380&comment_tracking=%7B%22tn%22%3A%22R%22%7D)
